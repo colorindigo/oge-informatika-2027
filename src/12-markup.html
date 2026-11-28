@@ -11,10 +11,10 @@
     <span class="brand-t"><b>Информатика</b><small>ОГЭ 2027</small></span>
   </button>
   <nav class="side-nav" id="tabs" aria-label="Разделы">
-    <button data-view="overview" data-icon="layers"><span>Главная</span></button>
-    <button data-view="theory" data-icon="note"><span>Теория</span></button>
-    <button data-view="practice" data-icon="check"><span>Практика</span></button>
-    <button data-view="exam" data-icon="bars"><span>Экзамен</span></button>
+    <button data-view="overview" data-icon="home"><span>Главная</span></button>
+    <button data-view="theory" data-icon="book"><span>Теория</span></button>
+    <button data-view="practice" data-icon="practice"><span>Практика</span></button>
+    <button data-view="exam" data-icon="checklist"><span>Экзамен</span></button>
     <button data-view="settings" data-icon="user"><span>Профиль</span></button>
   </nav>
   <button class="sync" id="sync" title="Прогресс и настройки" aria-label="Прогресс и настройки"><i></i><span>локально</span></button>
@@ -142,7 +142,7 @@
         <div class="pbar thin" id="art-timebar"><i style="width:0%"></i></div>
         <span class="st" id="art-scroll">До конца <b>не пролистано</b></span>
         <span style="flex:1"></span>
-        <button class="btn sm" id="art-next">Дальше →</button>
+        <button class="btn sm" id="art-next">Дальше<span data-icon="arrow-right"></span></button>
       </div>
     </div>
   </section>
@@ -258,8 +258,8 @@
           <div class="stmt" id="exam-stmt"></div>
           <div id="exam-answer"></div>
           <div class="answer">
-            <button class="btn" id="exam-prev">← Назад</button>
-            <button class="btn" id="exam-next">Вперёд →</button>
+            <button class="btn" id="exam-prev"><span data-icon="arrow-left"></span>Назад</button>
+            <button class="btn" id="exam-next">Вперёд<span data-icon="arrow-right"></span></button>
             <button class="btn quiet" id="exam-ask">Спросить Claude</button>
           </div>
         </div>
@@ -270,10 +270,10 @@
 </main>
 
 <nav class="botnav" id="botnav" aria-label="Разделы">
-  <button data-view="overview" data-icon="layers"><span>Главная</span></button>
-  <button data-view="theory" data-icon="note"><span>Теория</span></button>
-  <button data-view="practice" data-icon="check"><span>Практика</span></button>
-  <button data-view="exam" data-icon="bars"><span>Экзамен</span></button>
+  <button data-view="overview" data-icon="home"><span>Главная</span></button>
+  <button data-view="theory" data-icon="book"><span>Теория</span></button>
+  <button data-view="practice" data-icon="practice"><span>Практика</span></button>
+  <button data-view="exam" data-icon="checklist"><span>Экзамен</span></button>
   <button data-view="settings" data-icon="user"><span>Профиль</span></button>
 </nav>
 

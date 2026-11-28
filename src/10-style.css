@@ -533,6 +533,10 @@ svg.robot .bot { fill: none; stroke: var(--text); stroke-width: 1.4; }
   display: grid; place-items: center; font: 400 15px/1 var(--font-body); color: var(--text-2);
 }
 .step:hover .step-go { color: var(--text); }
+/* Иконки внутри кнопок и статусов: ступени 20 и 16, цвет — от подписи. */
+.step-go .ico, .btn .ico { width: 20px; height: 20px; }
+.btn [data-icon] { display: contents; }
+.lcard-state .ico { width: 16px; height: 16px; display: inline-block; vertical-align: -3px; margin-right: 4px; }
 .step-t {
   font: 600 19px/24px var(--font-display); color: var(--text);
   text-transform: uppercase; letter-spacing: 0.01em;
