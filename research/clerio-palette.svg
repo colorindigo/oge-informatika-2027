@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1154" viewBox="0 0 980 1154" role="img" aria-label="Палитра референса Clerio, снятая по пикселям">
+<style>text{font-family:Onest,-apple-system,"Helvetica Neue",Arial,sans-serif}.t{font-size:26px;font-weight:600;fill:#434952}.h{font-size:12px;font-weight:400;fill:#8A9099;letter-spacing:2px;text-transform:uppercase}.m{font-size:15px;font-weight:600;fill:#434952}.r{font-size:15px;fill:#434952}.n{font-size:13px;fill:#8A9099}</style>
+<rect width="980" height="1154" fill="#EEF0F2"/>
+<rect x="28" y="28" width="924" height="52" rx="10" fill="url(#band)"/>
+<defs><linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B1D1EB"/><stop offset="1" stop-color="#F7FBFE"/></linearGradient></defs>
+<text x="44" y="62" class="t">Палитра референса Clerio — снята по пикселям</text>
+<text x="28" y="150" class="h">Измерено</text>
+<text x="28" y="170" class="n">Доля — сколько пикселей этого тона в названной области трёх полотен референса.</text>
+<rect x="28" y="194" width="92" height="34" rx="8" fill="#B1D1EB" stroke="#DCE2EA"/>
+<text x="136" y="216" class="m">#B1D1EB</text>
+<text x="243" y="216" class="r">Шапка, верх</text>
+<text x="548" y="216" class="n">5,6% верхней полосы шапки</text>
+<rect x="28" y="240" width="92" height="34" rx="8" fill="#BBD7EE" stroke="#DCE2EA"/>
+<text x="136" y="262" class="m">#BBD7EE</text>
+<text x="243" y="262" class="r">Шапка, середина</text>
+<text x="548" y="262" class="n">6,8% средней полосы</text>
+<rect x="28" y="286" width="92" height="34" rx="8" fill="#F7FBFE" stroke="#DCE2EA"/>
+<text x="136" y="308" class="m">#F7FBFE</text>
+<text x="243" y="308" class="r">Шапка, низ</text>
+<text x="548" y="308" class="n">10,8% нижней полосы</text>
+<rect x="28" y="332" width="92" height="34" rx="8" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="136" y="354" class="m">#FFFFFF</text>
+<text x="243" y="354" class="r">Плашка карточки</text>
+<text x="548" y="354" class="n">69–79% площади карточек</text>
+<rect x="28" y="378" width="92" height="34" rx="8" fill="#FAFAFA" stroke="#DCE2EA"/>
+<text x="136" y="400" class="m">#FAFAFA</text>
+<text x="243" y="400" class="r">Второй фон панели</text>
+<text x="548" y="400" class="n">4,6% панели ассистента</text>
+<rect x="28" y="424" width="92" height="34" rx="8" fill="#EEF0F2" stroke="#DCE2EA"/>
+<text x="136" y="446" class="m">#EEF0F2</text>
+<text x="243" y="446" class="r">Фон страницы</text>
+<text x="548" y="446" class="n">2,2% панели ассистента</text>
+<rect x="28" y="470" width="92" height="34" rx="8" fill="#434952" stroke="#DCE2EA"/>
+<text x="136" y="492" class="m">#434952</text>
+<text x="243" y="492" class="r">Текст и тёмная кнопка</text>
+<text x="548" y="492" class="n">11% площади пилюли действия</text>
+<rect x="28" y="516" width="92" height="34" rx="8" fill="#585C63" stroke="#DCE2EA"/>
+<text x="136" y="538" class="m">#585C63</text>
+<text x="243" y="538" class="r">Текст вторичный</text>
+<text x="548" y="538" class="n">второй по частоте тёмный</text>
+<rect x="28" y="562" width="92" height="34" rx="8" fill="#5BA3ED" stroke="#DCE2EA"/>
+<text x="136" y="584" class="m">#5BA3ED</text>
+<text x="243" y="584" class="r">Синий графики</text>
+<text x="548" y="584" class="n">самый частый синий в карточках</text>
+<rect x="28" y="608" width="92" height="34" rx="8" fill="#7BC68D" stroke="#DCE2EA"/>
+<text x="136" y="630" class="m">#7BC68D</text>
+<text x="243" y="630" class="r">Зелёный, точка роста</text>
+<text x="548" y="630" class="n">самый частый зелёный</text>
+<rect x="28" y="654" width="92" height="34" rx="8" fill="#B6E5AC" stroke="#DCE2EA"/>
+<text x="136" y="676" class="m">#B6E5AC</text>
+<text x="243" y="676" class="r">Зелёный, столбики</text>
+<text x="548" y="676" class="n">самый частый в спарклайнах</text>
+<rect x="28" y="700" width="92" height="34" rx="8" fill="#EE8F8F" stroke="#DCE2EA"/>
+<text x="136" y="722" class="m">#EE8F8F</text>
+<text x="243" y="722" class="r">Красный, точка падения</text>
+<text x="548" y="722" class="n">самый частый красный</text>
+<rect x="28" y="746" width="92" height="34" rx="8" fill="#F5D2D1" stroke="#DCE2EA"/>
+<text x="136" y="768" class="m">#F5D2D1</text>
+<text x="243" y="768" class="r">Красный, столбики</text>
+<text x="548" y="768" class="n">самый частый в спарклайнах</text>
+<text x="28" y="826" class="h">Выведено</text>
+<text x="28" y="846" class="n">В референсе такой роли нет или измеренный тон не проходит по читаемости.</text>
+<rect x="28" y="870" width="92" height="34" rx="8" fill="#E4E8EE" stroke="#DCE2EA"/>
+<text x="136" y="892" class="m">#E4E8EE</text>
+<text x="243" y="892" class="r">Утопленное: поля и код</text>
+<text x="548" y="892" class="n">на шаг глубже фона страницы</text>
+<rect x="28" y="916" width="92" height="34" rx="8" fill="#8A9099" stroke="#DCE2EA"/>
+<text x="136" y="938" class="m">#8A9099</text>
+<text x="243" y="938" class="r">Текст третьей ступени</text>
+<text x="548" y="938" class="n">третья ступень шкалы текста</text>
+<rect x="28" y="962" width="92" height="34" rx="8" fill="#DCE2EA" stroke="#DCE2EA"/>
+<text x="136" y="984" class="m">#DCE2EA</text>
+<text x="243" y="984" class="r">Линия</text>
+<text x="548" y="984" class="n">разделители и таблицы</text>
+<rect x="28" y="1008" width="92" height="34" rx="8" fill="#E6EAEF" stroke="#DCE2EA"/>
+<text x="136" y="1030" class="m">#E6EAEF</text>
+<text x="243" y="1030" class="r">Линия слабая</text>
+<text x="548" y="1030" class="n">то же, тише</text>
+<rect x="28" y="1054" width="92" height="34" rx="8" fill="#4EA86A" stroke="#DCE2EA"/>
+<text x="136" y="1076" class="m">#4EA86A</text>
+<text x="243" y="1076" class="r">Зелёный читаемый</text>
+<text x="548" y="1076" class="n">точка #7BC68D затемнена под текст</text>
+<rect x="28" y="1100" width="92" height="34" rx="8" fill="#D9645C" stroke="#DCE2EA"/>
+<text x="136" y="1122" class="m">#D9645C</text>
+<text x="243" y="1122" class="r">Красный читаемый</text>
+<text x="548" y="1122" class="n">точка #EE8F8F затемнена под текст</text>
+<text x="28" y="1180" class="n">Референс: rondesignlab, Clerio CRM, Behance, © All Rights Reserved. Задачи и графика оттуда не переносятся — только структура.</text>
+<text x="28" y="1202" class="n">Замер 9 сентября 2026: три полотна по 1400 пунктов ширины, области интерфейса вырезаны отдельно от подложки презентации.</text>
+</svg>

@@ -1,0 +1,300 @@
+<aside class="side" aria-label="Разделы">
+  <button class="brand" id="brand" title="На главную" aria-label="На главную">
+    <svg class="brand-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M14.5 7H9.5C6.21252 7 4.56878 7 3.46243 7.90796C3.25989 8.07418 3.07418 8.25989 2.90796 8.46243C2 9.56878 2 11.2125 2 14.5C2 17.7875 2 19.4312 2.90796 20.5376C3.07418 20.7401 3.25989 20.9258 3.46243 21.092C4.56878 22 6.21252 22 9.5 22H14.5C17.7875 22 19.4312 22 20.5376 21.092C20.7401 20.9258 20.9258 20.7401 21.092 20.5376C22 19.4312 22 17.7875 22 14.5C22 11.2125 22 9.56878 21.092 8.46243C20.9258 8.25989 20.7401 8.07418 20.5376 7.90796C19.4312 7 17.7875 7 14.5 7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M12 7V5C12 4.44772 12.4477 4 13 4C13.5523 4 14 3.55228 14 3V2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7 12L8 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11.5 12L12.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M16 12L17 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7 17L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="brand-t"><b>Информатика</b><small>ОГЭ 2027</small></span>
+  </button>
+  <nav class="side-nav" id="tabs" aria-label="Разделы">
+    <button data-view="overview" data-icon="layers"><span>Главная</span></button>
+    <button data-view="theory" data-icon="note"><span>Теория</span></button>
+    <button data-view="practice" data-icon="check"><span>Практика</span></button>
+    <button data-view="exam" data-icon="bars"><span>Экзамен</span></button>
+    <button data-view="settings" data-icon="user"><span>Профиль</span></button>
+  </nav>
+  <button class="sync" id="sync" title="Прогресс и настройки" aria-label="Прогресс и настройки"><i></i><span>локально</span></button>
+</aside>
+
+<header class="navbar">
+  <div class="wrap navbar-in">
+    <button class="icon-btn nav-back" id="nav-back" data-icon="arrow-left" aria-label="Назад" hidden></button>
+    <button class="nav-mark" id="nav-mark" aria-label="На главную"><svg class="brand-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M14.5 7H9.5C6.21252 7 4.56878 7 3.46243 7.90796C3.25989 8.07418 3.07418 8.25989 2.90796 8.46243C2 9.56878 2 11.2125 2 14.5C2 17.7875 2 19.4312 2.90796 20.5376C3.07418 20.7401 3.25989 20.9258 3.46243 21.092C4.56878 22 6.21252 22 9.5 22H14.5C17.7875 22 19.4312 22 20.5376 21.092C20.7401 20.9258 20.9258 20.7401 21.092 20.5376C22 19.4312 22 17.7875 22 14.5C22 11.2125 22 9.56878 21.092 8.46243C20.9258 8.25989 20.7401 8.07418 20.5376 7.90796C19.4312 7 17.7875 7 14.5 7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M12 7V5C12 4.44772 12.4477 4 13 4C13.5523 4 14 3.55228 14 3V2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7 12L8 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11.5 12L12.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M16 12L17 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7 17L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg></button>
+    <div class="nav-title" id="nav-title">Главная</div>
+    <button class="icon-btn nav-ask" id="nav-ask" data-icon="chat" aria-label="Спросить Claude"></button>
+  </div>
+</header>
+
+<main>
+  <!-- ------------------------------- Путь ------------------------------- -->
+  <section class="view wrap" id="view-overview">
+    <div class="hero">
+      <div>
+        <h1>Читаем,<br>отрабатываем,<br>сдаём</h1>
+        <p class="lede">Три блока идут по порядку. Сначала теория темы, потом тест по ней — колода крутится, пока каждая задача не решена вчистую. Набрали 4,5 из 5 — открывается следующая тема. Когда темы закрыты, идёт экзамен целиком на 150 минут.</p>
+      </div>
+    </div>
+
+    <div class="next-up" style="margin-top:24px" id="next-up"></div>
+
+    <h3 class="sec-h">Ваш путь</h3>
+    <div class="steps3" id="steps3"></div>
+
+    <h3 class="sec-h">Шкала отметок</h3>
+    <div class="card figure">
+      <div class="fig-head">
+        <div>
+          <h3>Где вы сейчас на шкале</h3>
+          <p class="dim" style="margin:0">Первичные баллы от 0 до 21 и границы отметок</p>
+        </div>
+        <span class="origin" id="fig-src"></span>
+      </div>
+
+      <div class="hero-row">
+        <span class="hero-num" id="proj">0</span>
+        <span class="hero-unit">из 21 · отметка «<b id="proj-mark">2</b>»</span>
+      </div>
+
+      <div class="meter-wrap">
+        <div class="meter" id="meter"></div>
+        <div class="meter-axis" id="meter-axis"></div>
+        <div class="meter-legend" id="meter-legend"></div>
+        <div class="meter-marks" id="meter-marks"></div>
+      </div>
+
+      <p class="dim fig-note">Считается по доле верных ответов на каждой позиции и по зачётам части 2. Не прогноз, а зеркало того, что уже сделано.</p>
+
+      <details class="tableview">
+        <summary>Та же шкала таблицей</summary>
+        <table class="scale" style="margin-top:12px">
+          <tr><th>Отметка</th><th>Первичные баллы</th></tr>
+          <tbody id="scale-body"></tbody>
+        </table>
+        <p class="dim" id="scale-note" style="margin-top:12px"></p>
+      </details>
+    </div>
+
+    <div class="stats tiles kpi" id="kpi" style="margin-top:16px"></div>
+
+    <h3 class="sec-h">Об экзамене</h3>
+    <div class="stats tiles" id="facts"></div>
+    <div class="grid g2" style="margin-top:24px">
+      <div>
+        <span class="label">Источник</span>
+        <div class="quote-src" style="margin-top:12px">
+          <p id="src-quote"></p>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <span class="chip" id="src-date"></span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="label">Как устроен экзамен</span>
+        <p class="dim" style="margin-top:12px">Шестнадцать заданий, 150 минут, максимум 21 первичный балл. Задания 1–12 по одному баллу, 13, 15 и 16 — до двух, 14 — до трёх. Часть 1 — десять заданий с кратким ответом на бумаге, часть 2 — шесть на компьютере.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------------------ Теория ------------------------------ -->
+  <section class="view wrap" id="view-theory" hidden>
+    <div class="pmeta">
+      <h2 style="margin:0">Теория</h2>
+      <span class="of" id="theory-count"></span>
+    </div>
+    <div class="pbar" id="theory-bar" style="margin:12px 0 20px"><i style="width:0%"></i></div>
+    <p class="lede">Одна тема — одна позиция экзамена. Тема считается прочитанной, когда вы дошли до её конца и провели на ней разумное время; тогда открывается тест по этой теме.</p>
+    <div class="t-list" id="theory-list" style="margin-top:24px"></div>
+
+    <hr class="rule">
+    <span class="label">Полный кодификатор</span>
+    <p class="dim" style="margin-top:8px;max-width:62ch">Раздел 2 кодификатора целиком — 25 элементов содержания. Золотом помечены те, что прямо спрашивает демовариант; остальные ФИПИ не исключает и пишет об этом прямо.</p>
+    <div class="kes" id="kes" style="margin-top:20px"></div>
+  </section>
+
+  <!-- ------------------------------ Статья ------------------------------ -->
+  <section class="view wrap" id="view-article" hidden>
+    <div class="run-bar">
+      <span class="label" id="art-label"></span>
+    </div>
+    <div class="shell"><div class="inner">
+      <div class="art-grid">
+        <div>
+          <div class="article" id="art-body"></div>
+          <div id="art-end" style="height:1px"></div>
+        </div>
+        <aside class="art-side" id="art-side"></aside>
+      </div>
+    </div></div>
+    <div class="readbar">
+      <div class="readbar-in">
+        <span class="st" id="art-time">На теме <b>0:00</b> из ≈0:00</span>
+        <div class="pbar thin" id="art-timebar"><i style="width:0%"></i></div>
+        <span class="st" id="art-scroll">До конца <b>не пролистано</b></span>
+        <span style="flex:1"></span>
+        <button class="btn sm" id="art-next">Дальше →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------- Практика ----------------------------- -->
+  <section class="view wrap" id="view-practice" hidden>
+    <div class="pmeta">
+      <h2 style="margin:0">Практика</h2>
+      <span class="of" id="practice-count"></span>
+    </div>
+    <div class="pbar" id="practice-bar" style="margin:12px 0 20px"><i style="width:0%"></i></div>
+    <div class="subtabs" id="practice-tabs">
+      <button data-pt="own" aria-current="true">Тесты по позициям</button>
+      <button data-pt="ext">Внешние варианты</button>
+    </div>
+
+    <div id="practice-own">
+      <div id="practice-rules" style="margin-bottom:20px"></div>
+      <div class="answer" style="margin-top:16px">
+        <label class="dim" style="display:flex;gap:8px;align-items:center;cursor:pointer">
+          <input type="checkbox" id="free-order" style="width:16px;height:16px;accent-color:var(--accent-2)">
+          Открыть все темы сразу, без порядка
+        </label>
+      </div>
+      <div class="test-list" id="test-list" style="margin-top:24px"></div>
+    </div>
+
+    <div id="practice-ext" hidden></div>
+  </section>
+
+  <!-- ------------------------------- Тест ------------------------------- -->
+  <section class="view wrap" id="view-test" hidden>
+    <div class="run-bar">
+      <span class="label" id="test-label"></span>
+      <span style="flex:1"></span>
+      <span class="st" id="test-score"></span>
+      <div class="deck" id="test-deck"></div>
+    </div>
+    <details class="rules" id="test-rules"><summary>Правила теста</summary></details>
+    <div id="test-host"></div>
+  </section>
+
+  <!-- ----------------------------- Настройки ----------------------------- -->
+  <section class="view wrap" id="view-settings" hidden>
+    <div class="prof-head">
+      <span class="avatar" data-icon="user"></span>
+      <div>
+        <h2 style="margin:0">Профиль</h2>
+        <p class="dim" id="prof-sub" style="margin:4px 0 0">Прогресс хранится в этом браузере</p>
+      </div>
+    </div>
+    <h3 class="sec-h">Прогресс</h3>
+    <div class="prof-rows" id="prof-rows"></div>
+    <h3 class="sec-h">Оформление</h3>
+    <div class="theme-pick" id="theme-pick" role="group" aria-label="Тема">
+      <button data-theme-set="auto">Как в системе</button>
+      <button data-theme-set="light">Светлая</button>
+      <button data-theme-set="dark">Тёмная</button>
+    </div>
+    <h3 class="sec-h">Хранение и файл</h3>
+    <p class="dim">Прогресс — это прочитанные темы, сданные тесты, попытки экзамена, ваши программы для Робота и на Python. Он хранится в облаке и дублируется в этом браузере, поэтому занятие продолжается там, где остановились, — в том числе с телефона.</p>
+    <div class="grid g2" style="margin-top:24px">
+      <div class="card">
+        <span class="label">Где сейчас хранится</span>
+        <p id="set-where" style="margin-top:8px"></p>
+        <hr class="rule" style="margin:20px 0">
+        <span class="label">Что накоплено</span>
+        <table class="scale" style="margin-top:12px"><tbody id="set-summary"></tbody></table>
+      </div>
+      <div class="card">
+        <span class="label">Файл прогресса</span>
+        <p class="dim" style="margin-top:8px">Выгрузка нужна, чтобы перенести занятия на другой аккаунт или сохранить состояние перед сбросом.</p>
+        <div class="answer" style="margin-top:12px">
+          <button class="btn" id="set-export">Сохранить в файл</button>
+          <label class="btn" for="set-file">Загрузить из файла…</label>
+          <input type="file" id="set-file" accept=".json,application/json" hidden>
+        </div>
+        <div id="set-io"></div>
+        <hr class="rule" style="margin:20px 0">
+        <span class="label">Сброс</span>
+        <p class="dim" style="margin-top:8px">Сброс удаляет прочитанные темы, сданные тесты, попытки экзамена и сохранённые программы. Отменить это нельзя.</p>
+        <div class="answer" style="margin-top:12px" id="set-reset-row"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------- Экзамен ----------------------------- -->
+  <section class="view wrap" id="view-exam" hidden>
+    <div id="exam-setup">
+      <div class="pmeta">
+        <h2 style="margin:0">Экзамен</h2>
+        <span class="of" id="exam-count"></span>
+      </div>
+      <div class="pbar" id="exam-bar" style="margin:12px 0 20px"><i style="width:0%"></i></div>
+      <p class="lede">Шестнадцать заданий, 150 минут, максимум 21 первичный балл. Позиции 1–12 проверяются автоматически; задания 13 и 14 — по чек-листу критериев, 15 и 16 — исполнением.</p>
+      <div class="pos-grid" id="exam-variants" style="margin-top:24px"></div>
+      <div id="exam-history" style="margin-top:32px"></div>
+    </div>
+    <div id="exam-run" hidden>
+      <div class="exam-bar">
+        <span class="timer" id="exam-timer">2:30:00</span>
+        <span class="label" id="exam-name"></span>
+        <span style="flex:1"></span>
+        <button class="btn sm" id="exam-finish">Завершить и проверить</button>
+      </div>
+      <div class="rail" id="exam-rail"></div>
+      <div class="shell"><div class="inner">
+        <div class="task">
+          <div class="task-head">
+            <h3 id="exam-title"></h3>
+            <span class="origin" id="exam-origin"></span>
+          </div>
+          <div class="stmt" id="exam-stmt"></div>
+          <div id="exam-answer"></div>
+          <div class="answer">
+            <button class="btn" id="exam-prev">← Назад</button>
+            <button class="btn" id="exam-next">Вперёд →</button>
+            <button class="btn quiet" id="exam-ask">Спросить Claude</button>
+          </div>
+        </div>
+      </div></div>
+    </div>
+    <div id="exam-result" hidden></div>
+  </section>
+</main>
+
+<nav class="botnav" id="botnav" aria-label="Разделы">
+  <button data-view="overview" data-icon="layers"><span>Главная</span></button>
+  <button data-view="theory" data-icon="note"><span>Теория</span></button>
+  <button data-view="practice" data-icon="check"><span>Практика</span></button>
+  <button data-view="exam" data-icon="bars"><span>Экзамен</span></button>
+  <button data-view="settings" data-icon="user"><span>Профиль</span></button>
+</nav>
+
+
+<aside class="drawer" id="drawer" hidden aria-label="Разбор с Claude">
+  <div class="drawer-h">
+    <div>
+      <div class="label">Claude</div>
+      <div class="dim" id="drawer-ctx" style="margin-top:2px">Свободный вопрос по предмету</div>
+    </div>
+    <button class="btn quiet sm" id="drawer-close">Закрыть</button>
+  </div>
+  <div class="chat" id="chat"></div>
+  <div class="drawer-f">
+    <textarea class="field" id="chat-in" placeholder="Спросите про задание, тему или разбор…"></textarea>
+    <div class="row">
+      <button class="btn primary" id="chat-send" style="flex:1">Отправить</button>
+      <button class="btn" id="chat-stop" hidden>Стоп</button>
+    </div>
+    <div class="dim" id="chat-note"></div>
+  </div>
+</aside>
+
+<div class="toast" id="toast" hidden></div>
